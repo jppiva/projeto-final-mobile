@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "denji",
+    "slug": "denji",
+    "scheme": "denji",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
